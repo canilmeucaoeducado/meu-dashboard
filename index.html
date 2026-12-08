@@ -1288,6 +1288,20 @@ window.addEventListener('load', function() {
 });
 </script>
 <!-- End Microsoft Clarity -->
+<style>
+/* ===== OFERTA ESPECIAL ===== */
+.hero-price{margin:6px 0 12px;font-size:clamp(20px,3vw,26px);font-weight:700;text-align:center;color:#12264A}
+.hero-price .old{text-decoration:line-through;text-decoration-color:#E5252A;text-decoration-thickness:2px;opacity:.7;margin-right:6px}
+.hero-price strong{color:#12264A;font-size:1.5em;font-weight:800;background:linear-gradient(transparent 58%,rgba(253,188,2,.55) 58%)}
+.pricing-badge{display:inline-block;background:#E5252A;color:#fff;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:8px 18px;border-radius:999px;margin-bottom:8px;box-shadow:0 6px 16px rgba(229,37,42,.3);animation:pulseOffer 1.8s ease-in-out infinite}
+.pricing-old{color:#6b7280;font-size:22px;font-weight:700;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:#E5252A;margin-top:8px}
+@keyframes pulseOffer{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.pricing-badge{animation:none}}
+.buy-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:130;align-items:center;justify-content:center;gap:16px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:#12264A;color:#fff;border:0;transition:transform .25s}
+.buy-bar.hide{transform:translateY(110%);visibility:hidden}
+.buy-bar span{font-weight:700;font-size:14px;line-height:1.25}
+.buy-bar .offer-link{background:#FDBC02;color:#12264A;font-weight:800;font-size:14px;text-decoration:none;padding:12px 20px;border-radius:8px;white-space:nowrap}
+</style>
 </head>
 
 <body>
@@ -1323,6 +1337,7 @@ window.addEventListener('load', function() {
       </div>
 
       <div class="hero-cta">
+        <p class="hero-price"><span class="old">De R$ 197</span> <strong>por R$ 27</strong></p>
         <a
           href="#pricing"
           class="cta">
@@ -1572,13 +1587,15 @@ window.addEventListener('load', function() {
 
       <div class="pricing-card">
         <div class="pricing-card-eyebrow">ACESSO AO PROGRAMA COMPLETO</div>
-        <div class="pricing-price">R$ 197</div>
-        <div class="pricing-euro">Cerca de 32 euros</div>
+        <div class="pricing-badge">🔥 Oferta Especial</div>
+        <div class="pricing-old">De R$ 197</div>
+        <div class="pricing-price">Por R$ 27</div>
+        <div class="pricing-euro">Cerca de 5 euros</div>
         <p class="pricing-payment">Pagamento único</p>
         <ul class="pricing-benefits">
           <li>Plano de treinamento organizado em 4 semanas</li>
           <li>Acesso online pelo celular, tablet ou computador</li>
-          <li>Acesso válido por 2 anos</li>
+          <li>Acesso válido por 1 ano</li>
           <li>Suporte direto com Diego Lima</li>
           <li>7 dias de garantia. Se você desistir, eu devolvo seu dinheiro.</li>
         </ul>
@@ -1593,7 +1610,7 @@ window.addEventListener('load', function() {
 
 
   <div class="buy-bar hide" id="buyBar">
-    <a href="#pricing" class="cta">QUERO COMEÇAR AGORA</a>
+    <span>Oferta Especial: <s style="opacity:.7">R$ 197</s> R$ 27</span><a href="#pricing" class="offer-link">Quero começar</a>
   </div>
 
   <script>
